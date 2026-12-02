@@ -1,397 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width-device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <title> Dinuka Yasanjith</title>
-        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    </head>
-    <body>
-        <header class="header">
-            <a href="#" class="logo">portfolio</a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dinuka Yasanjith - Data Science undergraduate at Sabaragamuwa University of Sri Lanka. Machine learning, data analysis and full-stack web development projects.">
+    <title>Dinuka Yasanjith | Data Science &amp; Machine Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+</head>
+<body>
 
-            <nav class="navbar">
-                <a href="index.html" style="--i:1"class="active" >Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </header>
+    <header class="header">
+        <a href="#home" class="logo">Dinuka<span>.</span></a>
 
-<!-- Home  -->
-        <section class="home">
-            <div class="home-content">
-                <h3>Hello, It's me</h3>
-                <h1>Dinuka Yasanjith</h1>
-                <h3>And I'm a <span class="text"></span></h3>
-                <p>I’m a 2nd-year Data Science undergraduate.
-                    I love building creative solutions, working with databases, and exploring web technologies,  Outside of coding.</p>
-                <div class="profile-container">
-                    <img src="my.jpg" alt="Dinuka Yasanjith" class="profile-pic">
+        <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's me</h3>
+            <h1>Dinuka Yasanjith</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+            <p>I'm a 3rd-year Data Science undergraduate at Sabaragamuwa University of Sri Lanka.
+               I build machine learning models, test how they behave on real-world data,
+               and turn them into working web applications.</p>
+
+            <div class="home-sci">
+                <a href="https://www.linkedin.com/in/dinuka-yasanjith-31502744a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/DinukaYasanjith" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:wadinukayasanjith@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+
+            <div class="home-btns">
+                <a href="#projects" class="btn-box">View My Projects</a>
+                <a href="#contact" class="btn-box btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="profile-container">
+            <img src="my.jpg" alt="Dinuka Yasanjith" class="profile-pic">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-img reveal">
+            <img src="my.jpg" alt="Dinuka Yasanjith" class="profile-pic">
+        </div>
+
+        <div class="about-text reveal">
+            <h2>About <span>Me</span></h2>
+            <h4>Data Science Undergraduate</h4>
+            <p>I am a Data Science undergraduate with hands-on experience in machine learning,
+               data analysis, mathematical optimisation and full-stack web development.
+               I enjoy taking a project all the way: exploring the data, comparing models,
+               testing how robust and explainable they are, and deploying the result as an
+               application people can actually use.</p>
+            <p>I work mainly with Python and its data science libraries, SQL and the MERN stack.
+               I am currently looking for a Data Science internship where I can apply these
+               skills to real-world data problems and grow within a professional team.</p>
+
+            <div class="edu-list">
+                <div class="edu-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <h5>BSc (Hons) in Data Science</h5>
+                        <span>Sabaragamuwa University of Sri Lanka &middot; Expected 2028</span>
+                    </div>
                 </div>
-                <div class="home-sci">
-                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>  
+                <div class="edu-item">
+                    <i class="fa-solid fa-school"></i>
+                    <div>
+                        <h5>Physical Science</h5>
+                        <span>Bandaranayake Central College, Veyangoda &middot; 2022</span>
+                    </div>
                 </div>
-                <a href="#" class="btn-box">More About me</a>
-
             </div>
-        </section>
-
-<!-- About --->
-        <section class="about" id="about">
-            <div class="about-img">
-                <img src="my.jpg" class="profile-pic">
-            </div>
-
-            <div class="about-text">
-                <h2>About <span>Me</span></h2>
-                <h4>Full-Stack Developer</h4>
-                <p>I am a passionate and dedicated Data Science student with 
-                    a strong foundation in web development, programming, and database management. 
-                    I enjoy building creative and functional solutions that combine clean design 
-                    with efficient coding practices. My interests span both frontend and backend development, 
-                    allowing me to approach projects with a full-stack perspective. I am continuously 
-                    learning new technologies to enhance my skills and stay updated in the ever-evolving tech industry. 
-                    Beyond academics, I value teamwork, problem-solving, and delivering high-quality results in everything I do.</p>
-
-                    <a href="#" class="btn-box">More About Me</a>
-            </div>
-        </section>
-
-<!-- Skill Section -->
-<section class="skills" id="skills">
-  <h2 class="heading">My <span>Skills</span></h2>
-
-  <div class="skills-container">
-    <!-- Technical Skills -->
-    <div class="technical-skills">
-      <h3>Technical Skills</h3>
-
-      <div class="skill-bar" data-percent="60">
-        <span>HTML</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
-
-      <div class="skill-bar" data-percent="55">
-        <span>CSS</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
-
-      <div class="skill-bar" data-percent="40">
-        <span>Java</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
-
-      <div class="skill-bar" data-percent="65">
-        <span>C++</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
-
-      <div class="skill-bar" data-percent="10">
-        <span>React</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
-    </div>
-
-    <!-- Professional Skills -->
-    <div class="professional-skills">
-      <h3>Professional Skills</h3>
-      <div class="circle-container">
-        <div class="circle" data-percent="50">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Creativity</p>
         </div>
+    </section>
 
-        <div class="circle" data-percent="40">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Problem Solving</p>
-        </div>
+    <!-- Skills -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
 
-        <div class="circle" data-percent="60">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Communication</p>
-        </div>
-
-        <div class="circle" data-percent="55">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Teamwork</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-   <!-- Portfolio -->
-<section class="portfolio" id="portfolio">
-  <h2 class="heading">My <span>Projects</span></h2>
-  <div class="portfolio-container">
-
-    <div class="project-card">
-      <h3>Sarasavi Library System</h3>
-      <p>A library management system built with C# and SQL for efficient book tracking and database integration.</p>
-    </div>
-
-    <div class="project-card">
-      <h3> Pizza Kingdom</h3>
-      <p>A food ordering website developed with HTML, CSS, and JavaScript, offering an interactive and user-friendly UI.</p>
-    </div>
-
-    <div class="project-card">
-      <h3>SEFINITY Notes Platform</h3>
-      <p>A collaborative project built with HTML, CSS, JavaScript, PHP, and SQL to help students access lecture notes easily.</p>
-    </div>
-
-  </div>
-</section>
-
-
-  <!-- Contact Section -->
-<section class="contact" id="contact">
-  <h2 class="heading">Contact <span>Me</span></h2>
-
-  <div class="contact-info">
-    <p><strong>Email:</strong> <a href="mailto:wadinukayasanjith@gmail.com">wadinukayasanjith@gmail.com</a></p>
-    <p><strong>Phone:</strong> <a href="tel:+94 76 433 3754">+94 76 433 3754</a></p>
-  </div>
-
-  <form class="contact-form" action="https://formspree.io/f/mnqedgya" method="POST">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email" placeholder="Your Email" required>
-    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-    <button type="submit" class="btn-box">Send Message</button>
-  </form>
-
-  <div class="contact-sci">
-    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-    <a href="#"><i class="fa-brands fa-linkedin"></i></a>  
-  </div>
-</section>
-
-
-<!-- Footer -->
-<footer class="footer">
-  <div class="footer-nav">
-    <a href="index.html">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#contact">Contact</a>
-  </div>
-
-  <p class="copyright">© 2025 DharaDevVerse | All Rights Reserved</p>
-</footer>
-
-
-
-
-        <script src="script.js"></script>
-
-    </body>
-</html><!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width-device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <title> Dinuka Yasanjith</title>
-        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    </head>
-    <body>
-        <header class="header">
-            <a href="#" class="logo">portfolio</a>
-
-            <nav class="navbar">
-                <a href="index.html" style="--i:1"class="active" >Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </header>
-
-<!-- Home  -->
-        <section class="home">
-            <div class="home-content">
-                <h3>Hello, It's me</h3>
-                <h1>Dinuka Yasanjith</h1>
-                <h3>And I'm a <span class="text"></span></h3>
-                <p>I’m a 2nd-year Data Science undergraduate.
-                    I love building creative solutions, working with databases, and exploring web technologies,  Outside of coding.</p>
-                <div class="profile-container">
-                    <img src="my.jpg" alt="Dinuka Yasanjith" class="profile-pic">
+        <div class="skills-container">
+            <div class="skill-card reveal">
+                <h3><i class="fa-solid fa-code"></i> Programming</h3>
+                <div class="tags">
+                    <span>Python</span><span>JavaScript</span><span>SQL</span><span>HTML</span><span>CSS</span>
                 </div>
-                <div class="home-sci">
-                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>  
+            </div>
+
+            <div class="skill-card reveal">
+                <h3><i class="fa-solid fa-brain"></i> Data Science &amp; ML</h3>
+                <div class="tags">
+                    <span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span>
+                    <span>Classification</span><span>Cross-validation</span><span>Explainable AI</span>
                 </div>
-                <a href="#" class="btn-box">More About me</a>
-
-            </div>
-        </section>
-
-<!-- About --->
-        <section class="about" id="about">
-            <div class="about-img">
-                <img src="my.jpg" class="profile-pic">
             </div>
 
-            <div class="about-text">
-                <h2>About <span>Me</span></h2>
-                <h4>Full-Stack Developer</h4>
-                <p>I am a passionate and dedicated Data Science student with 
-                    a strong foundation in web development, programming, and database management. 
-                    I enjoy building creative and functional solutions that combine clean design 
-                    with efficient coding practices. My interests span both frontend and backend development, 
-                    allowing me to approach projects with a full-stack perspective. I am continuously 
-                    learning new technologies to enhance my skills and stay updated in the ever-evolving tech industry. 
-                    Beyond academics, I value teamwork, problem-solving, and delivering high-quality results in everything I do.</p>
-
-                    <a href="#" class="btn-box">More About Me</a>
+            <div class="skill-card reveal">
+                <h3><i class="fa-solid fa-chart-line"></i> Visualization</h3>
+                <div class="tags">
+                    <span>Matplotlib</span><span>Seaborn</span><span>Charts and model plots</span>
+                </div>
             </div>
-        </section>
 
-<!-- Skill Section -->
-<section class="skills" id="skills">
-  <h2 class="heading">My <span>Skills</span></h2>
+            <div class="skill-card reveal">
+                <h3><i class="fa-solid fa-diagram-project"></i> Graphs &amp; Optimisation</h3>
+                <div class="tags">
+                    <span>NetworkX</span><span>PuLP</span><span>Integer Linear Programming</span><span>Shortest-path models</span>
+                </div>
+            </div>
 
-  <div class="skills-container">
-    <!-- Technical Skills -->
-    <div class="technical-skills">
-      <h3>Technical Skills</h3>
+            <div class="skill-card reveal">
+                <h3><i class="fa-solid fa-globe"></i> Web Development</h3>
+                <div class="tags">
+                    <span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span>
+                    <span>REST APIs</span><span>JWT</span>
+                </div>
+            </div>
 
-      <div class="skill-bar" data-percent="60">
-        <span>HTML</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
+            <div class="skill-card reveal">
+                <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools</h3>
+                <div class="tags">
+                    <span>Git / GitHub</span><span>VS Code</span><span>Jupyter Notebook</span><span>Streamlit</span><span>Postman</span><span>MongoDB Compass</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-      <div class="skill-bar" data-percent="55">
-        <span>CSS</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
+    <!-- Projects -->
+    <section class="portfolio" id="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
 
-      <div class="skill-bar" data-percent="40">
-        <span>Java</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
+        <div class="portfolio-container">
 
-      <div class="skill-bar" data-percent="65">
-        <span>C++</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
+            <article class="project-card reveal">
+                <span class="project-type">Machine Learning &middot; Capstone Project II</span>
+                <h3>Crop Recommendation System</h3>
+                <p>A decision-support tool that predicts the most suitable crop from seven soil
+                   and climate inputs. I compared five classifiers, tested the best model under
+                   noisy inputs, explained its predictions with SHAP, and deployed it as a
+                   Streamlit app that returns the top three crops with confidence scores.</p>
+                <div class="stats">
+                    <div><strong>99.55%</strong><span>test accuracy</span></div>
+                    <div><strong>5</strong><span>models compared</span></div>
+                    <div><strong>22</strong><span>crops covered</span></div>
+                </div>
+                <div class="tags">
+                    <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>Streamlit</span>
+                </div>
+            </article>
 
-      <div class="skill-bar" data-percent="10">
-        <span>React</span>
-        <div class="bar"><div class="progress"></div></div>
-      </div>
-    </div>
+            <article class="project-card reveal">
+                <span class="project-type">Graph Theory &middot; Optimisation</span>
+                <h3>Ambulance Base Placement in Gampaha District</h3>
+                <p>Modelled the district road network as a weighted graph of 36 towns and
+                   63 road links to find the best bases for 1990 Suwa Seriya ambulances.
+                   I solved covering and p-centre models with integer linear programming and
+                   proposed an equity-constrained model that also protects remote towns.</p>
+                <div class="stats">
+                    <div><strong>56% &rarr; 69%</strong><span>people reached in 10 min</span></div>
+                    <div><strong>32 &rarr; 24 min</strong><span>worst-case response</span></div>
+                </div>
+                <div class="tags">
+                    <span>Python</span><span>NetworkX</span><span>PuLP</span><span>ILP</span><span>Matplotlib</span>
+                </div>
+            </article>
 
-    <!-- Professional Skills -->
-    <div class="professional-skills">
-      <h3>Professional Skills</h3>
-      <div class="circle-container">
-        <div class="circle" data-percent="50">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Creativity</p>
+            <article class="project-card reveal">
+                <span class="project-type">Full-Stack Web &middot; Capstone Project</span>
+                <h3>Disaster Relief Resource Allocation System</h3>
+                <p>A web platform to coordinate disaster relief, with separate dashboards for
+                   administrators, users and volunteers. It handles incident reporting, disaster
+                   and shelter management with image uploads, rule-based allocation of food,
+                   water and medical supplies, and email notifications to volunteers.</p>
+                <div class="stats">
+                    <div><strong>3</strong><span>user roles</span></div>
+                    <div><strong>REST</strong><span>APIs with JWT</span></div>
+                </div>
+                <div class="tags">
+                    <span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span><span>JWT</span>
+                </div>
+            </article>
+
         </div>
 
-        <div class="circle" data-percent="40">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Problem Solving</p>
+        <h3 class="sub-heading">Earlier Projects</h3>
+        <div class="mini-container">
+            <div class="mini-card reveal">
+                <h4>Sarasavi Library System</h4>
+                <p>A library management system built with C# and SQL for book tracking and database integration.</p>
+            </div>
+            <div class="mini-card reveal">
+                <h4>Pizza Kingdom</h4>
+                <p>A food ordering website built with HTML, CSS and JavaScript with an interactive, user-friendly UI.</p>
+            </div>
+            <div class="mini-card reveal">
+                <h4>SEFINITY Notes Platform</h4>
+                <p>A group project built with HTML, CSS, JavaScript, PHP and SQL to help students find lecture notes easily.</p>
+            </div>
         </div>
 
-        <div class="circle" data-percent="60">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Communication</p>
+        <a href="https://github.com/DinukaYasanjith" target="_blank" rel="noopener" class="btn-box github-btn">
+            <i class="fa-brands fa-github"></i> See more on GitHub
+        </a>
+    </section>
+
+    <!-- Achievements -->
+    <section class="achievements" id="achievements">
+        <h2 class="heading">My <span>Achievements</span></h2>
+
+        <div class="achievement-card reveal">
+            <i class="fa-solid fa-award"></i>
+            <div>
+                <h3>Dhack'26 Designathon Challenge &middot; Inter-University Category</h3>
+                <p>Took part as a member of Team Pixel Pulse in the inter-university designathon
+                   organised by the Student Association of the Department of Information Systems,
+                   University of Sri Jayewardenepura.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:wadinukayasanjith@gmail.com">wadinukayasanjith@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+94764333754">+94 76 433 3754</a></p>
+            <p><strong>Location:</strong> Nittambuwa, Sri Lanka</p>
         </div>
 
-        <div class="circle" data-percent="55">
-          <div class="outer"><div class="inner">0%</div></div>
-          <p>Teamwork</p>
+        <form class="contact-form" action="https://formspree.io/f/mnqedgya" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn-box">Send Message</button>
+        </form>
+
+        <div class="contact-sci">
+            <a href="https://www.linkedin.com/in/dinuka-yasanjith-31502744a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/DinukaYasanjith" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:wadinukayasanjith@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">&copy; 2026 Dinuka Yasanjith | All Rights Reserved</p>
+    </footer>
 
-   <!-- Portfolio -->
-<section class="portfolio" id="portfolio">
-  <h2 class="heading">My <span>Projects</span></h2>
-  <div class="portfolio-container">
-
-    <div class="project-card">
-      <h3>Sarasavi Library System</h3>
-      <p>A library management system built with C# and SQL for efficient book tracking and database integration.</p>
-    </div>
-
-    <div class="project-card">
-      <h3> Pizza Kingdom</h3>
-      <p>A food ordering website developed with HTML, CSS, and JavaScript, offering an interactive and user-friendly UI.</p>
-    </div>
-
-    <div class="project-card">
-      <h3>SEFINITY Notes Platform</h3>
-      <p>A collaborative project built with HTML, CSS, JavaScript, PHP, and SQL to help students access lecture notes easily.</p>
-    </div>
-
-  </div>
-</section>
-
-
-  <!-- Contact Section -->
-<section class="contact" id="contact">
-  <h2 class="heading">Contact <span>Me</span></h2>
-
-  <div class="contact-info">
-    <p><strong>Email:</strong> <a href="mailto:wadinukayasanjith@gmail.com">wadinukayasanjith@gmail.com</a></p>
-    <p><strong>Phone:</strong> <a href="tel:+94 76 433 3754">+94 76 433 3754</a></p>
-  </div>
-
-  <form class="contact-form" action="https://formspree.io/f/mnqedgya" method="POST">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email" placeholder="Your Email" required>
-    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-    <button type="submit" class="btn-box">Send Message</button>
-  </form>
-
-  <div class="contact-sci">
-    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-    <a href="#"><i class="fa-brands fa-linkedin"></i></a>  
-  </div>
-</section>
-
-
-<!-- Footer -->
-<footer class="footer">
-  <div class="footer-nav">
-    <a href="index.html">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#contact">Contact</a>
-  </div>
-
-  <p class="copyright">© 2025 DharaDevVerse | All Rights Reserved</p>
-</footer>
-
-
-
-
-        <script src="script.js"></script>
-
-    </body>
+    <script src="script.js"></script>
+</body>
 </html>
