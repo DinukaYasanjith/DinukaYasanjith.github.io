@@ -1,55 +1,54 @@
-var typed= new Typed(".text", {
-    strings:[ " Backend developer" , "Frontend developer"],
-    typeSpeed: 100,
-    backSpeed: 100,
-    backDelay: 1000,
-    loop:true
-})
+// Typing effect in the home section
+var typed = new Typed(".text", {
+    strings: ["Data Science Undergraduate", "Machine Learning Enthusiast", "Full-Stack Developer"],
+    typeSpeed: 80,
+    backSpeed: 50,
+    backDelay: 1200,
+    loop: true
+});
 
-// Skill animations when in view
 document.addEventListener("DOMContentLoaded", () => {
-  const skillSection = document.querySelector("#skills");
-  const progressBars = document.querySelectorAll(".skill-bar");
-  const circles = document.querySelectorAll(".circle");
+    // Mobile menu open / close
+    const menuBtn = document.querySelector(".menu-btn");
+    const navbar = document.querySelector(".navbar");
+    const navLinks = document.querySelectorAll(".navbar a");
 
-  const animateSkills = () => {
-    progressBars.forEach(bar => {
-      const percent = bar.getAttribute("data-percent");
-      const progress = bar.querySelector(".progress");
-      progress.style.width = percent + "%";
-      progress.textContent = percent + "%";
+    menuBtn.addEventListener("click", () => {
+        const open = navbar.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", open);
     });
 
-    circles.forEach(circle => {
-  const percent = circle.getAttribute("data-percent");
-  const outer = circle.querySelector(".outer");
-  const inner = circle.querySelector(".inner");
-  let current = 0;
+    navLinks.forEach(link => {
+        link.addEventListener("click", () => {
+            navbar.classList.remove("open");
+            menuBtn.setAttribute("aria-expanded", false);
+        });
+    });
 
-  const updateCircle = setInterval(() => {
-    if (current >= percent) {
-      clearInterval(updateCircle);
-    } else {
-      current++;
-      inner.textContent = current + "%";
-      outer.style.setProperty("--angle", current * 3.6 + "deg");
-      outer.style.background = `conic-gradient(#0ef ${current * 3.6}deg, #222 0deg)`;
-    }
-  }, 20);
+    // Fade cards in when they scroll into view
+    const revealItems = document.querySelectorAll(".reveal");
+    const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    revealItems.forEach(item => revealObserver.observe(item));
+
+    // Highlight the menu link of the section currently on screen
+    const sections = document.querySelectorAll("section[id]");
+    const navObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(link => {
+                    link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+                });
+            }
+        });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+
+    sections.forEach(section => navObserver.observe(section));
 });
-
-    
-  };
-
-  // Intersection Observer to trigger animation once
-  const observer = new IntersectionObserver(entries => {
-    if (entries[0].isIntersecting) {
-      animateSkills();
-      observer.disconnect();
-    }
-  }, { threshold: 0.5 });
-
-  observer.observe(skillSection);
-});
-
-
